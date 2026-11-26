@@ -25,7 +25,8 @@ return {
       },
       formatters = {
         ["clang-format"] = {
-          prepend_args = { "-style=Google" },
+          -- Same as: clang-format --style='{BasedOnStyle: Google, IncludeBlocks: Preserve}' -i <file>
+          prepend_args = { "--style={BasedOnStyle: Google, IncludeBlocks: Preserve}" },
         },
 
         ["google-java-format"] = {
