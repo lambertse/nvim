@@ -2,6 +2,7 @@
 -- Add this to your plugin manager (e.g., lazy.nvim, packer, etc.)
 return {
   "petertriho/nvim-scrollbar",
+  branch = "v1",
   dependencies = {
     "kevinhwang91/nvim-hlslens", -- For search integration
     "lewis6991/gitsigns.nvim", -- For git integration

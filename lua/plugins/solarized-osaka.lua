@@ -102,8 +102,8 @@ return {
         hl.Normal = { bg = "NONE", fg = cream }
         hl.NormalFloat = { bg = "NONE", fg = cream }
         hl.NormalSB = { bg = "NONE", fg = cream }
-        hl.FloatBorder = { fg = claude_orange, bg = dark_bg }
-        hl.FloatTitle = { fg = claude_orange, bg = dark_bg, bold = true }
+        hl.FloatBorder = { fg = claude_orange, bg = "NONE" }
+        hl.FloatTitle  = { fg = claude_orange, bg = "NONE", bold = true }
         hl.NeoTreeWinSeparator = { fg = "#6b6154", bg = "NONE" }
         hl.WinSeparator = { fg = "#6b6154", bg = "NONE" }
         hl.VertSplit = { fg = "#6b6154", bg = "NONE" }
